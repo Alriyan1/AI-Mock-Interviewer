@@ -29,7 +29,6 @@
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install --upgrade pip
-pip install -r requirements.txt
 ```
 
 
@@ -71,3 +70,4 @@ streamlit run .\app.py
 - Add audio/video recording for spoken-answer practice and automated scoring.
 
 ---
+
